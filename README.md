@@ -21,8 +21,7 @@ A binary CNN classifier that distinguishes **real** from **AI-generated (fake)**
 
 > Upload a face image and the model returns a **Real / Fake verdict** with confidence scores.
 
-https://github.com/maramnaili/Deepfake-Image-Detection/assets/demo.mp4
-
+<video src="https://github.com/user-attachments/assets/a66adb95-a390-4b0d-a190-e3f9e2142a34" controls width="700"></video>
 ---
 
 ## Model Architecture
@@ -79,7 +78,7 @@ The model is **better at catching real images** (recall 0.88) than fake ones (re
 
 ---
 
-## 🖥️ Gradio Demo
+## Gradio Demo
 
 The last cell launches an interactive Gradio interface:
 
@@ -93,7 +92,7 @@ demo.launch(share=True)   # generates a public URL
 
 ---
 
-## 🛠️ Training Details
+## Training Details
 
 | Parameter | Value |
 |---|---|
@@ -107,7 +106,7 @@ demo.launch(share=True)   # generates a public URL
 
 ---
 
-## 📋 Notebook Walkthrough
+## Notebook Walkthrough
 
 | Step | Description |
 |---|---|
